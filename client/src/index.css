@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  font-family: 'Poppins', sans-serif !important;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background: #f8f8f8;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.item-name {
+  color: #14213d !important;
+  font-size: 1.08rem;
+  font-weight: 700 !important;
+  line-height: 1.3;
+}
+
+/* .item-button button {
+  margin-top: 20px;
+  width: 200px;
+  background-color: rgb(34, 78, 9);
+  color: white;
+} */
+
+.spinner {
+  position:absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  z-index: 100;
+}
+
+.spinner-border {
+  height: 100px;
+  width: 100px;
+}
+
+.d-flex {
+  display: flex !important;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Category Section */
+.category {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background-color: #ffffff;
+  border-radius: 50px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-right: 15px;
+}
+
+.category h4 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+.category img {
+  margin-left: 0;
+  width: 46px;
+  height: 46px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.category:hover {
+  transform: translateY(-3px);
+}
+
+.category-active {
+  border: none;
+  background-color: rgb(228, 227, 227);
+}
+
+
+/* Item Cards (Zomato-like Design) */
+.ant-col {
+  padding: 10px;
+}
+
+.item-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.item-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.16);
+}
+
+.menu-card.ant-card {
+  border: none !important;
+  border-radius: 18px !important;
+  overflow: hidden !important;
+  box-shadow: none !important;
+}
+
+.menu-card-image {
+  width: 100% !important;
+  height: 220px !important;
+  object-fit: cover !important;
+  display: block !important;
+  border-radius: 0 !important;
+}
+
+.menu-card .ant-card-body {
+  padding: 16px !important;
+}
+
+.menu-card-body {
+  display: grid;
+  gap: 12px;
+}
+
+.menu-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.menu-card-price-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  min-width: 96px;
+  padding: 9px 12px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fff7ed 0%, #ffe9e2 100%);
+  box-shadow: inset 0 0 0 1px rgba(214, 40, 40, 0.08);
+}
+
+.menu-card-price-label {
+  color: #9a3412;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.menu-card-head .price {
+  flex-shrink: 0;
+  color: #d62828 !important;
+  font-weight: 800 !important;
+  font-size: 1.2rem !important;
+  line-height: 1.1;
+  margin-top: 2px;
+}
+
+.menu-card-category {
+  margin: 4px 0 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.menu-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.menu-status-tag {
+  margin-right: 0 !important;
+  border-radius: 999px !important;
+  padding: 4px 10px !important;
+}
+
+/* Add to Cart Button */
+.add-to-cart {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background-color: #e60000;
+}
+
+/* ---------- Register page -----------*/
+
+.register {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  height: 100vh;
+  background: #f0f2f5;
+}
+
+.register input {
+  width: 400px !important;
+}
+
+.register-form {
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border-radius: 12px;
+}
+
+.register-form h1{
+  text-align: center;
+  background-color: #001529;
+  color: white;
+  padding: 10px;
+  border-radius: 5px
+  ;
+}
+
+.register-form h3{
+  color: rgb(43, 43, 43);
+  text-align: center;
+}
+
+img {
+  vertical-align: middle;
+  border-style: none;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .category {
+    padding: 8px 12px;
+  }
+
+  .category h4 {
+    font-size: 14px;
+  }
+
+  .menu-card-image {
+    height: 180px !important;
+  }
+
+  .menu-card .ant-card-body {
+    padding: 14px !important;
+  }
+
+  .menu-card-head {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .menu-card-price-block {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .menu-card-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .add-to-cart {
+    width: 100%;
+    margin-right: 0;
+  }
+}
